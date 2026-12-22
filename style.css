@@ -32,3 +32,11 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:8px 20px 32p
 .doc .promise{margin:20px 0}
 .doc .promise h2{margin-top:0}
 code{font-size:.9em;background:var(--line);padding:1px 5px;border-radius:5px}
+.langs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;font-size:.9rem;margin:0 0 18px}
+.langs a{color:#fff;opacity:.75;text-decoration:none;padding:4px 2px}
+.langs a:hover{opacity:1;text-decoration:underline}
+.langs a[aria-current]{opacity:1;color:var(--gold);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.bar .langs{margin:0;justify-content:flex-end}
+.doc .note{color:var(--muted);font-size:.92rem;margin:-12px 0 18px}
+@media (max-width:560px){.langs{display:grid;grid-template-columns:repeat(3,auto);justify-content:center;gap:2px 18px}.bar .langs{width:100%;justify-content:start}}
