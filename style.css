@@ -21,3 +21,14 @@ li{margin:4px 0}
 .later{color:var(--muted);font-size:.9rem;margin-left:6px}
 a{color:var(--accent)}
 footer{text-align:center;color:var(--muted);font-size:.9rem;padding:8px 20px 32px}
+.bar{background:var(--navy);padding:12px 20px}
+.bar .home{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600;font-size:1.1rem}
+.doc{max-width:760px}
+.doc h1{font-size:1.9rem;margin:8px 0 0}
+.doc .date{color:var(--muted);margin:2px 0 20px}
+.doc h2{margin:28px 0 6px}
+.doc h3{font-size:1rem;margin:18px 0 4px}
+.doc p,.doc li{color:var(--ink)}
+.doc .promise{margin:20px 0}
+.doc .promise h2{margin-top:0}
+code{font-size:.9em;background:var(--line);padding:1px 5px;border-radius:5px}
